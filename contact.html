@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="D3S FOODS — delicious authentic Nigerian flavors, cooked fresh daily.">
+<title>Contact Us | D3S FOODS</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container navbar">
+    <a class="brand" href="index.html" aria-label="D3S FOODS home">
+      <img src="logo_naija.jpeg" alt="D3S FOODS logo">
+      <div class="brand-text"><strong>D3S FOODS</strong><span>...delicious authentic flavors, cooked fresh daily</span></div>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a class="" href="index.html">Home</a>
+      <a class="" href="services.html">Services</a>
+      <a class="" href="menu.html">Menu</a>
+      <a class="" href="merch.html">Merch</a>
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+    <button class="cart-toggle" id="cartToggle" aria-label="Open cart">🛒 Cart <span class="cart-badge" id="cartBadge">0</span></button>
+  </div>
+</header>
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+  <div class="cart-head"><h3>Your Order</h3><button id="cartClose" aria-label="Close cart">×</button></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <div class="total-row"><span>Grand Total</span><strong id="cartTotal">₦0</strong></div>
+    <button class="btn green" id="checkoutBtn">Checkout via WhatsApp</button>
+  </div>
+</aside>
+
+<main>
+<section class="page-hero"><div class="container"><span class="eyebrow">Direct Reach-Out</span><h1>Let's talk food.</h1><p>Questions, catering requests, workplace meals or custom orders? Reach D3S FOODS directly.</p></div></section>
+<section class="section"><div class="container contact-grid">
+<a class="glass contact-card" href="https://wa.me/2349047091830" target="_blank" rel="noopener"><div class="icon">💬</div><h3>WhatsApp</h3><p>Contact us on WhatsApp</p></a>
+<a class="glass contact-card" href="https://instagram.com/davidolams293" target="_blank" rel="noopener"><div class="icon">📸</div><h3>Instagram</h3><p>@d3s_foods</p></a>
+<a class="glass contact-card" href="mailto:d3stinedwebsolutions@gmail.com"><div class="icon">✉️</div><h3>Email</h3><p>orders@d3sfoods.com</p></a>
+</div>
+<div class="glass form-wrap"><div class="section-head"><span class="eyebrow">Instant WhatsApp Inquiry</span><h2>Send us a message</h2><p>Your form details will be formatted into a WhatsApp message.</p></div>
+<form id="inquiryForm"><div class="form-grid">
+<div class="field"><label for="name">Full Name</label><input id="name" required autocomplete="name" placeholder="Your full name"></div>
+<div class="field"><label for="phone">Phone Number</label><input id="phone" required autocomplete="tel" placeholder="+234..."></div>
+<div class="field full"><label for="service">Service Choice</label><select id="service" required><option value="">Choose a service</option><option>À La Carte Food Order</option><option>Catering / Party Trays</option><option>Workplace Subscription</option><option>Delivery Inquiry</option><option>Merchandise</option><option>General Inquiry</option></select></div>
+<div class="field full"><label for="message">Message</label><textarea id="message" required placeholder="Tell us what you need..."></textarea></div>
+<div class="field full"><button class="btn green" type="submit">Send via WhatsApp →</button></div>
+</div></form></div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2026 D3S FOODS. All rights reserved.</p>
+    <div class="socials" aria-label="Social links">
+      <a href="https://wa.me/2349047091830" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M20.5 3.5A11.9 11.9 0 0 0 12.05 0C5.48 0 .13 5.35.13 11.92c0 2.1.55 4.15 1.6 5.96L.03 24l6.27-1.64a11.9 11.9 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.48-8.41ZM12.06 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.72.98.99-3.63-.23-.37a9.85 9.85 0 0 1-1.51-5.27c0-5.45 4.43-9.88 9.88-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.44-4.43 9.87-9.89 9.87Zm5.42-7.4c-.3-.15-1.78-.88-2.05-.98-.27-.1-.47-.15-.67.15-.2.3-.77.98-.94 1.18-.17.2-.35.23-.65.08-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.03 1-1.03 2.45s1.06 2.84 1.21 3.04c.15.2 2.08 3.18 5.03 4.46.7.3 1.25.48 1.68.62.71.23 1.36.2 1.87.12.57-.08 1.78-.73 2.03-1.43.25-.7.25-1.3.17-1.43-.07-.13-.27-.2-.57-.35Z"/></svg>
+      </a>
+      <a href="https://instagram.com/davidolams293" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5A4.5 4.5 0 1 1 12 16.5 4.5 4.5 0 0 1 12 7.5Zm0 2A2.5 2.5 0 1 0 12 14.5 2.5 2.5 0 0 0 12 9.5ZM17.5 6a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5Z"/></svg>
+      </a>
+      <a href="mailto:d3stinedwebsolutions@gmail.com" aria-label="Email">
+        <svg viewBox="0 0 24 24"><path d="M2 4h20v16H2V4Zm10 8 8-5H4l8 5Zm0 2L4 9v9h16V9l-8 5Z"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script>
+
+const WA_NUMBER="2349047091830";
+const CART_KEY="d3s_foods_cart";
+const fallbackImg="hero_banner.jpeg";
+function getCart(){try{return JSON.parse(localStorage.getItem(CART_KEY)||"[]")}catch(e){return[]}}
+function saveCart(c){localStorage.setItem(CART_KEY,JSON.stringify(c));renderCart()}
+function money(n){return "₦"+Number(n).toLocaleString("en-NG")}
+function totalItems(){return getCart().reduce((s,i)=>s+i.qty,0)}
+function renderCart(){
+  const cart=getCart(), box=document.getElementById("cartItems"), badge=document.getElementById("cartBadge"), totalEl=document.getElementById("cartTotal");
+  badge.textContent=totalItems();
+  if(!cart.length){box.innerHTML='<div class="cart-empty">Your cart is empty.<br>Add delicious dishes from the menu.</div>';totalEl.textContent="₦0";return}
+  let total=0;
+  box.innerHTML=cart.map((item,index)=>{const sub=item.price*item.qty;total+=sub;return `
+    <div class="cart-item">
+      <img src="${item.image||fallbackImg}" alt="${item.name}" onerror="this.src='${fallbackImg}'">
+      <div><h4>${item.name}</h4><small>${money(item.price)} × ${item.qty}</small>
+        <div class="qty"><button data-minus="${index}">−</button><b>${item.qty}</b><button data-plus="${index}">+</button></div>
+      </div>
+      <div><b>${money(sub)}</b><button class="remove" data-remove="${index}" aria-label="Remove ${item.name}">🗑</button></div>
+    </div>`}).join("");
+  totalEl.textContent=money(total);
+}
+function openCart(){document.getElementById("cartDrawer").classList.add("open");document.getElementById("cartOverlay").classList.add("open")}
+function closeCart(){document.getElementById("cartDrawer").classList.remove("open");document.getElementById("cartOverlay").classList.remove("open")}
+function toast(msg){const t=document.getElementById("toast");if(!t)return;t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),1800)}
+function addToCart(item){
+  const cart=getCart(), found=cart.find(x=>x.id===item.id);
+  if(found)found.qty++; else cart.push({...item,qty:1});
+  saveCart(cart);openCart();toast("Added to your cart!");
+}
+document.getElementById("cartToggle").addEventListener("click",openCart);
+document.getElementById("cartClose").addEventListener("click",closeCart);
+document.getElementById("cartOverlay").addEventListener("click",closeCart);
+document.getElementById("cartItems").addEventListener("click",e=>{
+  const cart=getCart(); let i;
+  if(e.target.dataset.plus!==undefined){i=+e.target.dataset.plus;cart[i].qty++}
+  if(e.target.dataset.minus!==undefined){i=+e.target.dataset.minus;cart[i].qty--;if(cart[i].qty<=0)cart.splice(i,1)}
+  if(e.target.dataset.remove!==undefined){cart.splice(+e.target.dataset.remove,1)}
+  saveCart(cart);
+});
+document.getElementById("checkoutBtn").addEventListener("click",()=>{
+  const cart=getCart();
+  if(!cart.length){toast("Your cart is empty.");return}
+  let total=0, lines=["Hello D3S FOODS! I'd like to place an order:",""];
+  cart.forEach(i=>{const sub=i.price*i.qty;total+=sub;lines.push(`${i.name} — ${i.qty} × ${money(i.price)} = ${money(sub)}`)});
+  lines.push("",`Grand Total: ${money(total)}`,"","Please confirm availability and delivery/pickup details.");
+  window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`,"_blank");
+});
+window.addEventListener("storage",renderCart);
+renderCart();
+
+
+document.getElementById("inquiryForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const name=document.getElementById("name").value.trim(), phone=document.getElementById("phone").value.trim();
+ const service=document.getElementById("service").value, message=document.getElementById("message").value.trim();
+ const text=`Hello D3S FOODS!%0A%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AService: ${encodeURIComponent(service)}%0AMessage: ${encodeURIComponent(message)}`;
+ window.open(`https://wa.me/2349047091830?text=${text}`,"_blank");
+});
+
+document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("navLinks").classList.toggle("open"));
+</script>
+</body>
+</html>
